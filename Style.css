@@ -1,20 +1,25 @@
 nav{ background-color: black; 
     height: 100px; 
-    width: auto;
+    width: 100vh;
 display: flex;}
 
 header{
     background-image: url(https://wp.aulab.it/wp-content/uploads/2015/03/Chat-gpt-10-prompts-per-web-developer-768x432-1.jpg);
     height: 100px;
     background-position: center; 
-    height: 100px; 
-    width: 100 px;
+    background-size: cover;
+    width: 100%;
 text-align: center;}
-
+body{
+    margin: 0%;
+}
 div{
     text-align:center;
 }
 
+main{
+    display: flex;
+}
 .flex-1{
     display: flex;
     justify-content: center;
@@ -24,10 +29,17 @@ div{
 .flex{
     background-color: black;
     border-color: white;
+    margin-top: 70px;
     display: flex;
-    gap: 50px;
-    padding-left: 20px;
-    container: 60px;}
+    gap: 30px;
+justify-content: space-around;}
+
+aside{background-color: gainsboro;
+  
+width: 250px;
+height: 400px;
+display: flex;
+flex-direction: column;}
     
     .logoimag{ 
         height: 60px;
@@ -37,14 +49,18 @@ ul{
     display: inline-flex;
     list-style: none;
     list-style-position: center;
+    color:white;
 gap: 20px;
 padding-bottom: 30px;}
+
 
 p { font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;}
 h2, p, h4, h5{
     color: white;
 text-justify: auto;}
+
 h3{color: yellow;}
+
 .yellow{
     color: yellow;
 }
@@ -71,6 +87,7 @@ body{
     background-color: white;
     height: 50px;
     width: 100px;
+    cursor: pointer;
     border-radius: 10px;
 }
 .BottoneHover{
@@ -79,10 +96,64 @@ body{
     
 }
 
-@media query (max-width: 600px)
-{
-    .flex{
-        header{ whidth: 50px; height: 50px;}
-        flex-direction: column;
-    }
+.icona{
+    width: 50px;
+    height: 50px;
+    position: absolute;
+    left: 95%;
+padding-top: 10px;}
+
+
+
+
+
+.logoimag{ 
+    height: 50px;
+    width: 50px;
+    padding: 10px;}
+    
+footer{
+    background-color: gray;
+    color: white;
+    align-items: center;
+    margin-top: 20px;
+    width: 100%;
 }
+    @media screen and (max-width: 600px){
+        .flex{
+            display: block;
+            columns: row;
+            contain: 40px;
+            column-gap: 20px;
+        }
+        .Foto{
+    height: 50px; 
+    width: 150px;
+    align-content: center;
+         }
+        header{
+    min-height: 50px;
+    background-position: center; 
+    width: 50vh;
+    margin-right: 0%;
+    margin-left: 0%;
+text-align: center;}
+
+nav{ background-color: black; 
+    height: 80px; 
+    width: auto;
+display: flex;}
+footer{
+    width: 50vh;
+    align-items: center;
+        }
+        aside{
+            display: block;
+            flex-direction: column;
+            height: 200px;
+            width: 50vh
+        }
+        main{
+            display: block;
+        }
+ }
